@@ -1,0 +1,7 @@
+fastapi 
+uvicorn
+python-jose[cryptography] 
+argon2-cffi
+python-multipart
+jinja2
+sqlalchemy 
